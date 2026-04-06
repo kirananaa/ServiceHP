@@ -1,0 +1,22 @@
+<resources>
+
+    <!-- Biru utama (shield) -->
+    <color name="blue_primary">#0D47A1</color>
+
+    <!-- Biru lebih terang -->
+    <color name="blue_light">#1976D2</color>
+
+    <!-- Oranye (icon tools) -->
+    <color name="orange_accent">#FF8C00</color>
+
+    <!-- Background splash -->
+    <color name="splash_bg">#FFFFFF</color>
+
+    <!-- Background utama -->
+    <color name="surface_soft">#F5F7FA</color>
+
+    <!-- Text -->
+    <color name="text_primary">#212121</color>
+    <color name="text_muted">#757575</color>
+
+</resources>
