@@ -11,6 +11,7 @@
 
     <!-- Background splash -->
     <color name="splash_bg">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
 
     <!-- Background utama -->
     <color name="surface_soft">#F5F7FA</color>

@@ -1,4 +1,4 @@
-package com.example.servicehp
+package com.app.servicehp
 
 import org.junit.Test
 

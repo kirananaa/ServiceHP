@@ -12,7 +12,7 @@ android {
 
     defaultConfig {
         // ID unik aplikasi
-        applicationId = "com.app.foodorder.v1"
+        applicationId = "com.app.service.v1"
 
         // Minimum versi Android yang bisa menjalankan aplikasi
         minSdk = 24

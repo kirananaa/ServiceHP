@@ -5,24 +5,22 @@ import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import androidx.appcompat.app.AppCompatActivity
-import com.app.servicehp.v1.databinding.ActivityMainBinding
+import com.app.servicehp.v1.MainActivity
+
 class SplashActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        // Menghubungkan ke layout activity_splash.xml
+        // Menggunakan layout splash
         setContentView(R.layout.activity_splash)
 
-        // Delay untuk splash screen
+        // Delay sebelum masuk ke MainActivity
         Handler(Looper.getMainLooper()).postDelayed({
 
-            // Pindah ke MainActivity
             startActivity(Intent(this, MainActivity::class.java))
-
-            // Tutup SplashActivity agar tidak bisa kembali
             finish()
 
-        }, 1500) // 1500 ms = 1.5 detik
+        }, 1500) // 1.5 detik
     }
 }

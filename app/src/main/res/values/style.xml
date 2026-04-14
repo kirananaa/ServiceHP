@@ -1,0 +1,36 @@
+<resources>
+
+    <!-- Alias -->
+    <style name="Text" parent="Text.H1" />
+    <style name="Card" parent="Card.Clean" />
+
+    <!-- ================= TEXT ================= -->
+
+    <style name="Text.H1">
+        <item name="android:textSize">@dimen/text_h1</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="Text.BodyMuted">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <style name="Text.SubtitleWhite">
+        <item name="android:textSize">@dimen/text_subtitle</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- ================= CARD ================= -->
+
+    <!-- FIX ERROR DI SINI -->
+    <style name="Card.Clean" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">2dp</item>
+        <item name="cardCornerRadius">@dimen/radius_lg</item>
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+</resources>

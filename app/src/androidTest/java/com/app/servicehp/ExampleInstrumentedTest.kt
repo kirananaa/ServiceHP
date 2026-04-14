@@ -1,4 +1,4 @@
-package com.example.servicehp
+package com.app.servicehp
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

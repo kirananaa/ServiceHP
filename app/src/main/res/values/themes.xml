@@ -1,20 +1,30 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- Theme utama -->
+    <!-- ================= THEME UTAMA ================= -->
     <style name="Theme.ServiceHP" parent="Theme.Material3.Light.NoActionBar">
-        <!-- Warna utama (biru tua dari logo) -->
-        <item name="colorPrimary">@color/blue_primary</item>
 
-        <!-- Warna sekunder (oranye dari logo) -->
+        <!-- Primary (biru) -->
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary (oranye) -->
         <item name="colorSecondary">@color/orange_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">@color/surface_soft</item>
 
         <!-- Status bar -->
         <item name="android:statusBarColor">@color/blue_primary</item>
+
     </style>
 
-    <!-- Splash Screen -->
+    <!-- ================= SPLASH ================= -->
     <style name="Theme.ServiceHP.Splash" parent="Theme.Material3.Light.NoActionBar">
+
         <item name="android:windowBackground">@color/splash_bg</item>
+        <item name="android:statusBarColor">@color/splash_bg</item>
+
     </style>
 
 </resources>
